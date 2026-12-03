@@ -53,7 +53,9 @@ My contributions include defining the product vision, establishing functional re
 
 ## Professional Portfolio
 
-A public-facing product case study showcasing FirstShift's capabilities, technical architecture, development milestones, and documented testing accomplishments will be available in this repository.
+Explore the complete FirstShift professional product case study, featuring application screenshots, product capabilities, technical architecture, security verification, development milestones, and founder contributions.
+
+### [View Full FirstShift Product Portfolio (PDF)](./FirstShift%20Premium%20Product%20Portfolio.pdf)
 
 ## Development Roadmap
 
